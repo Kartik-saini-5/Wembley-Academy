@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leadership — Wembley Academy</title>
+  <meta name="description" content="Meet the leadership team at Wembley Academy, Khatauli." />
+  <meta name="theme-color" content="#0B1428" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <!-- Same Header, update nav active state -->
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+        <span class="brand__mark" aria-hidden="true">WA</span>
+        <span class="brand__text">
+          <span class="brand__name">Wembley Academy</span>
+          <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="academics.html">Academics</a></li>
+          <li><a class="nav__link" href="facilities.html">Facilities</a></li>
+          <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
+          <li><a class="nav__link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="admissions.html">Admission Enquiry</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main">
+    
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="page-hero__breadcrumb">Home <span>/</span> About <span>/</span> Leadership</p>
+        <h1 class="page-hero__title">School Leadership</h1>
+        <p class="page-hero__lede">Guiding Wembley Academy with a commitment to educational excellence and student welfare.</p>
+      </div>
+    </section>
+
+    <!-- PRINCIPAL'S MESSAGE -->
+    <section class="section">
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="media-placeholder" style="aspect-ratio: 3 / 4;">
+            <span class="media-placeholder__label">Principal's<br>Photograph</span>
+          </div>
+        </div>
+        <div class="about__body">
+          <div class="section__head reveal">
+            <p class="section__eyebrow">From the Principal's Desk</p>
+            <h2 class="section__title">A message for our families</h2>
+            <blockquote style="font-family: var(--font-heading); font-size: var(--fs-xl); line-height: 1.5; color: var(--color-ink); border-left: 3px solid var(--gold-500); padding-left: var(--space-4); margin-bottom: var(--space-5);">
+              "Education is not just about academic success; it is about building character, resilience, and empathy. At Wembley Academy, we strive to create an environment where every child feels safe to explore, learn, and grow."
+            </blockquote>
+            <p class="section__lede">
+              Our dedicated faculty works tirelessly to ensure that students receive the right balance of guidance and independence. We believe in fostering a strong partnership between the school and parents, as together we can provide the best possible foundation for our children's future.
+            </p>
+            <p style="margin-top: var(--space-4); font-weight: 600; color: var(--color-ink);">
+              <span class="token">{{PRINCIPAL_NAME}}</span><br>
+              <span style="font-size: var(--fs-sm); font-weight: 400; color: var(--color-text-muted);">Principal, Wembley Academy</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANAGEMENT TEAM -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="section__eyebrow">Our Team</p>
+          <h2 class="section__title">Leadership &amp; Administration</h2>
+          <p class="section__lede">Meet the team responsible for the academic and administrative operations of the school.</p>
+        </div>
+
+        <div class="grid grid--auto">
+          
+          <article class="card reveal" style="text-align: center;">
+            <div class="media-placeholder" style="width: 120px; height: 120px; border-radius: 50%; margin-inline: auto; margin-bottom: var(--space-4);">
+              <span class="media-placeholder__label">Photo</span>
+            </div>
+            <h3 class="card__title"><span class="token">{{LEADER_1_NAME}}</span></h3>
+            <p class="card__meta">Principal</p>
+          </article>
+
+          <article class="card reveal" data-delay="1" style="text-align: center;">
+            <div class="media-placeholder" style="width: 120px; height: 120px; border-radius: 50%; margin-inline: auto; margin-bottom: var(--space-4);">
+              <span class="media-placeholder__label">Photo</span>
+            </div>
+            <h3 class="card__title"><span class="token">{{LEADER_2_NAME}}</span></h3>
+            <p class="card__meta">Vice Principal / Coordinator</p>
+          </article>
+
+          <article class="card reveal" data-delay="2" style="text-align: center;">
+            <div class="media-placeholder" style="width: 120px; height: 120px; border-radius: 50%; margin-inline: auto; margin-bottom: var(--space-4);">
+              <span class="media-placeholder__label">Photo</span>
+            </div>
+            <h3 class="card__title"><span class="token">{{LEADER_3_NAME}}</span></h3>
+            <p class="card__meta">Administrative Head</p>
+          </article>
+
+        </div>
+        <p class="section__note text-center" style="margin-inline: auto; text-align: center; border: 0; padding: 0; margin-top: var(--space-6);">
+          * Staff names and designations shown above are placeholders and will be updated once confirmed by the school office.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <!-- ... same as about.html ... -->
+  </footer>
+</body>
+</html>

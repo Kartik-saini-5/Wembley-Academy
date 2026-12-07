@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus Life — Wembley Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <!-- Same Header, update active link -->
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="page-hero__breadcrumb">Home <span>/</span> Campus Life</p>
+        <h1 class="page-hero__title">Life at Wembley</h1>
+        <p class="page-hero__lede">Discover the events, activities, and everyday moments that make our school special.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <!-- Gallery Filters -->
+        <div class="gallery-filters reveal" role="tablist" aria-label="Filter Gallery">
+          <button class="gallery-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Photos</button>
+          <button class="gallery-filter-btn" data-filter="events" role="tab" aria-selected="false">Events</button>
+          <button class="gallery-filter-btn" data-filter="sports" role="tab" aria-selected="false">Sports</button>
+          <button class="gallery-filter-btn" data-filter="academics" role="tab" aria-selected="false">Academics</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery">
+          
+          <!-- Item 1 -->
+          <figure class="gallery__item gallery-item reveal" data-category="events">
+            <img src="assets/en.jpg" alt="School Event" loading="lazy" />
+            <figcaption class="gallery__cap">Annual Day Celebration</figcaption>
+          </figure>
+
+          <!-- Item 2 (Placeholder) -->
+          <figure class="gallery__item gallery-item reveal" data-category="sports">
+            <div class="gallery__media media-placeholder"><span class="media-placeholder__label">Sports Day</span></div>
+            <figcaption class="gallery__cap">Inter-house Sports</figcaption>
+          </figure>
+
+          <!-- Item 3 (Placeholder) -->
+          <figure class="gallery__item gallery-item reveal" data-category="academics">
+            <div class="gallery__media media-placeholder"><span class="media-placeholder__label">Science Exhibition</span></div>
+            <figcaption class="gallery__cap">Science Exhibition</figcaption>
+          </figure>
+
+          <!-- Item 4 (Placeholder) -->
+          <figure class="gallery__item gallery-item reveal" data-category="events">
+            <div class="gallery__media media-placeholder"><span class="media-placeholder__label">Independence Day</span></div>
+            <figcaption class="gallery__cap">Independence Day</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><!-- Same as before --></footer>
+</body>
+</html>

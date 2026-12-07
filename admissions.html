@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admissions — Wembley Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- HEADER (Copy from index.html) -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Logo" style="height: 44px; border-radius: 4px;" />
+        <span class="brand__text"><span class="brand__name">Wembley Academy</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span></button>
+      <nav class="nav" id="primary-nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="academics.html">Academics</a></li>
+          <li><a class="nav__link" href="facilities.html">Facilities</a></li>
+          <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
+          <li><a class="nav__link is-active" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <h1 class="page-hero__title">Admissions 2026-27</h1>
+        <p class="page-hero__lede">Join the Wembley Academy family. Fill out the enquiry form below to start your child's journey with us.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="section__head section__head--center reveal">
+          <h2 class="section__title">Admission Enquiry Form</h2>
+          <p class="section__lede">Our team will review your enquiry and contact you shortly.</p>
+        </div>
+
+        <form class="reveal" data-delay="1" action="#" method="POST">
+          <div class="grid grid--auto">
+            <div class="form-group">
+              <label class="form-label" for="parent-name">Parent/Guardian Name <span class="required">*</span></label>
+              <input type="text" id="parent-name" class="form-control" placeholder="Enter full name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="student-name">Student Name <span class="required">*</span></label>
+              <input type="text" id="student-name" class="form-control" placeholder="Enter full name" required />
+            </div>
+          </div>
+
+          <div class="grid grid--auto">
+            <div class="form-group">
+              <label class="form-label" for="phone">Mobile Number <span class="required">*</span></label>
+              <input type="tel" id="phone" class="form-control" placeholder="10-digit mobile number" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="class">Class Applying For <span class="required">*</span></label>
+              <select id="class" class="form-control" required>
+                <option value="">Select Class</option>
+                <option value="Nursery">Nursery</option>
+                <option value="KG">KG</option>
+                <option value="1">Class I</option>
+                <option value="2">Class II</option>
+                <option value="3">Class III</option>
+                <option value="4">Class IV</option>
+                <option value="5">Class V</option>
+                <option value="6">Class VI</option>
+                <option value="7">Class VII</option>
+                <option value="8">Class VIII</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address (Optional)</label>
+            <input type="email" id="email" class="form-control" placeholder="example@email.com" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="message">Any specific query? (Optional)</label>
+            <textarea id="message" class="form-control" placeholder="Type your message here..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg" style="width: 100%;">Submit Enquiry</button>
+          <p class="form-hint text-center" style="margin-top: 1rem;">Note: The submission logic and OTP verification will be activated in Phase 4.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- Same Footer as index.html -->
+  </footer>
+</body>
+</html>

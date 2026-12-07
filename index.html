@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wembley Academy — Khatauli, Uttar Pradesh</title>
+  <meta name="description" content="Wembley Academy, Khatauli. A premium school for students from Nursery to Class VIII." />
+  <meta name="theme-color" content="#0B1428" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- UPDATED HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+        <img src="assets/logo.jpg" alt="Wembley Academy Logo" style="height: 44px; width: auto; object-fit: contain; border-radius: 4px;" />
+        <span class="brand__text">
+          <span class="brand__name">Wembley Academy</span>
+          <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="academics.html">Academics</a></li>
+          <li><a class="nav__link" href="facilities.html">Facilities</a></li>
+          <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
+          <li><a class="nav__link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="admissions.html">Admission Enquiry</a>
+      </nav>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__media" role="img" aria-label="Wembley Academy Campus"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Khatauli, Uttar Pradesh &middot; Nursery to Class VIII</p>
+        <h1 class="hero__title" id="hero-title">A school where learning<br />becomes a lifelong strength</h1>
+        <p class="hero__lede">Wembley Academy teaches students from Nursery to Class VIII in Khatauli, Uttar Pradesh. Explore our academic approach, our campus, and everything a family needs to know before applying.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="about.html">Explore the School</a>
+          <a class="btn btn--outline-light btn--lg" href="admissions.html">Admission Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (Updated with ab.jpg) -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__media reveal">
+          <img src="assets/wa.jpg" alt="About Wembley Academy" style="border-radius: var(--radius-lg); width: 100%; height: auto; object-fit: cover;" />
+        </div>
+        <div class="about__body">
+          <div class="section__head reveal">
+            <p class="section__eyebrow">About the school</p>
+            <h2 class="section__title" id="about-title">An introduction to Wembley Academy</h2>
+            <p class="section__lede">Wembley Academy is a Nursery to Class VIII school located in Khatauli, Uttar Pradesh. This website is the school's digital campus — the place where families learn about the school and begin the admission process.</p>
+          </div>
+          <dl class="about__facts reveal" data-delay="1">
+            <div class="about__fact"><dt>Classes</dt><dd>Nursery to Class VIII</dd></div>
+            <div class="about__fact"><dt>Location</dt><dd>Khatauli, Uttar Pradesh</dd></div>
+            <div class="about__fact"><dt>Medium</dt><dd>CBSE (English Medium)</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAMPUS PREVIEW (Updated with your photos) -->
+    <section class="section section--surface" id="campus" aria-labelledby="campus-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Campus life</p>
+          <h2 class="section__title" id="campus-title">A look around the campus</h2>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--lg reveal">
+            <img src="assets/cd.jpg" alt="Campus Building" loading="lazy" />
+            <figcaption class="gallery__cap">Campus Building</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide reveal" data-delay="1">
+            <img src="assets/en.jpg" alt="School Events" loading="lazy" />
+            <figcaption class="gallery__cap">School Events</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-delay="2">
+            <img src="assets/fb.jpg" alt="Facilities" loading="lazy" />
+            <figcaption class="gallery__cap">Facilities</figcaption>
+          </figure>
+          <figure class="gallery__item reveal" data-delay="3">
+            <img src="assets/a.jpg" alt="Principal" loading="lazy" />
+            <figcaption class="gallery__cap">Leadership</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide reveal" data-delay="2">
+            <img src="assets/mn.jpg" alt="Management" loading="lazy" />
+            <figcaption class="gallery__cap">Management Team</figcaption>
+          </figure>
+          <figure class="gallery__item gallery__item--wide reveal" data-delay="3">
+            <img src="assets/wa.jpg" alt="Wembley Academy" loading="lazy" />
+            <figcaption class="gallery__cap">Our Campus</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMISSIONS CTA -->
+    <section class="cta section--tight" id="admissions" aria-labelledby="admissions-title">
+      <div class="container cta__inner">
+        <div>
+          <p class="section__eyebrow">Admissions</p>
+          <h2 class="cta__title" id="admissions-title">Admissions are open for Nursery to Class VIII</h2>
+          <p class="cta__text">Submit an enquiry and the school office will guide you through the admission process.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--primary btn--lg" href="admissions.html">Start an Admission Enquiry</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.jpg" alt="Wembley Academy" style="height: 44px; border-radius: 4px;" />
+          <span class="brand__text"><span class="brand__name">Wembley Academy</span><span class="brand__tag">Khatauli, Uttar Pradesh</span></span>
+        </a>
+        <p class="footer__blurb">A Nursery to Class VIII school in Khatauli, Uttar Pradesh.</p>
+      </div>
+      <nav class="footer__col">
+        <h2 class="footer__heading">Explore</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col">
+        <h2 class="footer__heading">School</h2>
+        <ul class="footer__list">
+          <li><a href="campus-life.html">Campus Life</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__heading">Contact</h2>
+        <address class="footer__contact">
+          <p>Wembley Academy<br>Khatauli, Uttar Pradesh, India</p>
+          <p>Phone: <span class="token">{{SCHOOL_PHONE}}</span></p>
+          <p>Email: <span class="token">{{SCHOOL_EMAIL}}</span></p>
+        </address>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="copyright-year">2026</span> Wembley Academy. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

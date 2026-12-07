@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us — Wembley Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header"><!-- Same Header --></header>
+  
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <h1 class="page-hero__title">Contact Us</h1>
+        <p class="page-hero__lede">We would love to hear from you. Visit our campus or reach out via phone or email.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about">
+        <div class="about__body reveal">
+          <h2 class="section__title">Get in Touch</h2>
+          <div class="footer__contact" style="color: var(--color-ink); font-size: var(--fs-lg); margin-top: 2rem;">
+            <p style="margin-bottom: 1.5rem;">
+              <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Address</strong>
+              Wembley Academy<br>
+              Khatauli, Uttar Pradesh, India<br>
+              <span class="token">{{SCHOOL_ADDRESS_DETAIL}}</span>
+            </p>
+            <p style="margin-bottom: 1.5rem;">
+              <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Phone</strong>
+              <span class="token">{{SCHOOL_PHONE}}</span>
+            </p>
+            <p>
+              <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Email</strong>
+              <span class="token">{{SCHOOL_EMAIL}}</span>
+            </p>
+          </div>
+        </div>
+        <div class="about__media reveal" data-delay="1">
+          <!-- Map Placeholder -->
+          <div class="media-placeholder" style="aspect-ratio: 1; border-radius: var(--radius-lg);">
+             <span class="media-placeholder__label">Google Map Integration<br>(Phase 4)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="site-footer"><!-- Same Footer --></footer>
+</body>
+</html>
