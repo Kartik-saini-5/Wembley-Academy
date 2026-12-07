@@ -1,0 +1,329 @@
+/* ==========================================================================
+   WEMBLEY ACADEMY — responsive.css
+   Layer 4 of 4: ALL media queries live here. Loaded last so overrides win.
+   Base styles in style.css / components.css are mobile-first.
+   Breakpoints: 480 · 640 · 768 · 1024 · 1280 · 1536
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   ≥ 480px — large phones
+   -------------------------------------------------------------------------- */
+@media (min-width: 480px) {
+  .hero__actions {
+    gap: var(--space-4);
+  }
+
+  .gallery__media {
+    min-height: 240px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ≥ 640px — small tablets
+   -------------------------------------------------------------------------- */
+@media (min-width: 640px) {
+  .footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery__item--lg,
+  .gallery__item--wide {
+    grid-column: span 2;
+  }
+
+  .cta__actions .btn {
+    flex: 0 0 auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ≥ 768px — tablets
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  .hero__break {
+    display: block;
+  }
+
+  .hero__lede {
+    font-size: var(--fs-xl);
+  }
+
+  .about {
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .cta__inner {
+    grid-template-columns: minmax(0, 1.5fr) auto;
+  }
+
+  .cta__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta__actions .btn {
+    width: 100%;
+  }
+
+  /* Editorial mosaic */
+  .gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: clamp(150px, 16vw, 210px);
+  }
+
+  .gallery__item--lg {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .gallery__item--wide {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  .gallery__media {
+    min-height: 0;
+    height: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ≥ 1024px — desktop: navigation returns to the header row
+   -------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 82px;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav {
+    position: static;
+    z-index: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(1rem, 2.4vw, 2.5rem);
+    width: auto;
+    padding: 0;
+    overflow: visible;
+    background-image: none;
+    border-left: 0;
+    transform: none;
+    visibility: visible;
+    transition: none;
+  }
+
+  .nav__list {
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(0.75rem, 1.6vw, 1.75rem);
+  }
+
+  .nav__link {
+    padding: 0.55rem 0.15rem;
+    border-bottom: 0;
+    font-size: var(--fs-sm);
+  }
+
+  .nav__link::after {
+    bottom: 0.15rem;
+  }
+
+  .nav__cta {
+    align-self: auto;
+  }
+
+  .nav-backdrop {
+    display: none;
+  }
+
+  /* Wider hero copy column on desktop */
+  .hero__inner {
+    padding-block-start: calc(var(--header-h) + clamp(3rem, 9vh, 6rem));
+    padding-block-end: clamp(3.5rem, 9vh, 6.5rem);
+  }
+
+  .hero__title {
+    max-width: 20ch;
+  }
+
+  .about {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .cta__inner {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+
+  .cta__actions {
+    align-items: flex-end;
+  }
+
+  .cta__actions .btn {
+    width: auto;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
+    gap: clamp(1.5rem, 3vw, 2.75rem);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ≥ 1280px — large desktop
+   -------------------------------------------------------------------------- */
+@media (min-width: 1280px) {
+  .hero__title {
+    font-size: clamp(3rem, 1.6rem + 3.4vw, 4.25rem);
+  }
+
+  .gallery {
+    grid-auto-rows: clamp(180px, 13vw, 240px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ≥ 1536px — wide screens: container widens, gutters grow
+   -------------------------------------------------------------------------- */
+@media (min-width: 1536px) {
+  .container {
+    max-width: var(--container-wide);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Print — keeps the page usable on paper
+   -------------------------------------------------------------------------- */
+@media print {
+  .site-header,
+  .nav-backdrop,
+  .skip-link,
+  .hero__media,
+  .hero__overlay,
+  .cta::after {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .hero {
+    min-height: 0;
+    background: #fff;
+    color: #000;
+    padding-block: 1rem;
+  }
+
+  .hero__title,
+  .hero__lede,
+  .hero__eyebrow {
+    color: #000;
+    animation: none;
+  }
+
+  .js .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+/* Mobile par bhi links dikhane ke liye (Optional) */
+@media (max-width: 1023px) {
+  .header__inner {
+    flex-wrap: wrap; /* Logo aur Menu ek ke neeche ek aayenge */
+    padding-block: 10px;
+  }
+  .nav {
+    position: static;
+    flex-direction: row;
+    width: 100%;
+    transform: none;
+    visibility: visible;
+    background: transparent;
+    padding: 10px 0 0 0;
+    overflow-x: auto; /* Agar zyada links hain toh scroll ho sake */
+    gap: 15px;
+    border: none;
+  }
+  .nav__list {
+    flex-direction: row;
+    gap: 15px;
+  }
+  .nav-toggle { display: none; } /* Hamburger icon hata dein */
+  .nav__cta { display: none; } /* Mobile par CTA button chhupa dein */
+}
+/* ==========================================================================
+   MOBILE HAMBURGER MENU FIX (MAX 1023px)
+   ========================================================================== */
+@media (max-width: 1023px) {
+  /* 1. Header ko wapas row me set karein (Logo left, Hamburger right) */
+  .header__inner {
+    flex-wrap: nowrap; 
+    justify-content: space-between;
+    padding-block: 0;
+  }
+
+  /* 2. Hamburger button ko wapas dikhayein */
+  .nav-toggle {
+    display: inline-flex !important;
+  }
+
+  /* 3. Links ko slide-in panel banayein */
+  .nav {
+    position: fixed !important;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 101;
+    display: flex;
+    flex-direction: column;
+    width: min(86vw, 360px);
+    padding: calc(var(--header-h) + var(--space-6)) var(--space-6) var(--space-10);
+    overflow-y: auto;
+    background-image: linear-gradient(175deg, #16233E 0%, #0B1428 100%);
+    border-left: 1px solid rgba(226, 204, 160, 0.20);
+    
+    /* Default me screen ke bahar chhupa rahe */
+    transform: translateX(105%); 
+    visibility: hidden;
+    transition: transform var(--dur-mid) var(--ease-out), visibility 0s linear var(--dur-mid);
+  }
+
+  /* 4. Jab JS ke zariye 'is-open' class lage, toh screen par aaye */
+  .nav.is-open {
+    transform: translateX(0) !important; 
+    visibility: visible !important;
+    transition: transform var(--dur-mid) var(--ease-out), visibility 0s linear 0s;
+  }
+
+  /* 5. Menu ke andar links ko vertical (upar-neeche) karein */
+  .nav__list {
+    flex-direction: column !important;
+    width: 100%;
+    gap: var(--space-1);
+  }
+
+  .nav__link {
+    display: block;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 1.1rem;
+  }
+
+  /* 6. Menu ke andar Admission button dikhayein */
+  .nav__cta {
+    display: inline-flex !important;
+    margin-top: 1rem;
+    width: 100%;
+  }
+}
