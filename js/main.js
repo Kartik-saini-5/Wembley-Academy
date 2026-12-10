@@ -105,4 +105,73 @@
       });
     }
   }
+  /* ------------------------------------------------------------------
+   4. Portal Theme Switcher
+   ------------------------------------------------------------------ */
+var themeBtns = document.querySelectorAll('.theme-btn');
+var portalBody = document.body;
+
+// Function to apply theme
+function setTheme(themeName) {
+  // Remove all theme classes
+  portalBody.classList.remove('theme-gold', 'theme-maroon');
+  
+  // Add selected theme class (blue is default, so we don't need a class for it)
+  if (themeName !== 'blue') {
+    portalBody.classList.add('theme-' + themeName);
+  }
+  
+  // Update active button state
+  themeBtns.forEach(function(btn) {
+    btn.classList.remove('is-active');
+    if (btn.getAttribute('data-theme') === themeName) {
+      btn.classList.add('is-active');
+    }
+  });
+  
+  // Save to localStorage
+  localStorage.setItem('wa_portal_theme', themeName);
+}
+
+// Apply saved theme on load
+if (themeBtns.length > 0) {
+  var savedTheme = localStorage.getItem('wa_portal_theme') || 'blue';
+  setTheme(savedTheme);
+  
+  // Add click listeners
+  themeBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      setTheme(this.getAttribute('data-theme'));
+    });
+  });
+}
+/* ------------------------------------------------------------------
+   5. Random Theme Shuffler (Royal vs Sage)
+   ------------------------------------------------------------------ */
+var themeShufflerBtn = document.getElementById('theme-shuffler');
+
+function applyRandomTheme() {
+  // 0 matlab Royal (Default), 1 matlab Sage
+  var randomTheme = Math.random() < 0.5 ? 'default' : 'sage';
+  
+  if (randomTheme === 'sage') {
+    document.body.classList.add('theme-sage');
+  } else {
+    document.body.classList.remove('theme-sage');
+  }
+}
+
+// Apply random theme on every page load
+applyRandomTheme();
+
+// Toggle theme manually on button click
+if (themeShufflerBtn) {
+  themeShufflerBtn.addEventListener('click', function() {
+    if (document.body.classList.contains('theme-sage')) {
+      document.body.classList.remove('theme-sage');
+    } else {
+      document.body.classList.add('theme-sage');
+    }
+  });
+}
 })();
