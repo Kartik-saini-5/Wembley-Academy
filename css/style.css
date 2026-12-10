@@ -393,31 +393,32 @@ strong {
   position: absolute;
   inset: 0;
   z-index: -2;
+  /* Path check karein: Aapki image assets folder mein hai */
   background-image: url("../assets/wa.jpg");
   background-size: cover;
   background-position: center 35%;
   background-repeat: no-repeat;
   background-color: var(--navy-800);
+  
+  /* Note: Yahan se transform: scale hataya gaya hai kyunki wo image ko hide kar raha tha */
 }
-
 .hero__overlay {
   position: absolute;
   inset: 0;
   z-index: -1;
-  /* Image ko clear rakhne ke liye diagonal gradient (Bottom-Left dark, Top-Right clear) */
+  /* Perfect balance: Left side dark (text ke liye), Right side clear (image ke liye) */
   background-image:
     linear-gradient(
-      to top right,
+      to right,
       rgba(11, 20, 40, 0.95) 0%,
-      rgba(11, 20, 40, 0.75) 35%,
-      rgba(11, 20, 40, 0.10) 70%,
-      rgba(11, 20, 40, 0.00) 100%
+      rgba(11, 20, 40, 0.75) 45%,
+      rgba(11, 20, 40, 0.20) 100%
     ),
-    /* Header ke peeche halka sa dark gradient taaki logo clear dikhe */
     linear-gradient(
       to bottom,
-      rgba(11, 20, 40, 0.80) 0%,
-      rgba(11, 20, 40, 0.00) 25%
+      rgba(11, 20, 40, 0.60) 0%,
+      rgba(11, 20, 40, 0.00) 30%,
+      rgba(11, 20, 40, 0.85) 100%
     );
 }
 .hero__inner {
@@ -434,9 +435,16 @@ strong {
   letter-spacing: var(--ls-label);
   text-transform: uppercase;
   color: var(--gold-300);
-  margin-bottom: var(--space-5);
+  margin-bottom: var(--space-4);
+  
+  /* Capsule hataya gaya, sirf text shadow add ki taaki image par aasani se padha ja sake */
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+  text-shadow: 0 2px 8px rgba(11, 20, 40, 0.9), 0 1px 3px rgba(0, 0, 0, 0.8);
 }
-
 .hero__title {
   color: var(--color-on-dark);
   font-size: var(--fs-5xl);
@@ -672,4 +680,49 @@ strong {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3);
+}
+/* ==========================================================================
+   THEME 2: SAGE & SAND (Earthy & Elegant)
+   ========================================================================== */
+.theme-sage {
+  --bg-canvas: #F5F4F0;
+  --bg-surface: #FFFFFF;
+  --accent-sage: #7D938A;
+  --accent-sand: #C9B79C;
+  --text-primary: #2B2E2C;
+  --text-muted: #68706C;
+  --border-subtle: #E2E0D8;
+  
+  /* Mapping to existing variables so the whole site changes */
+  --navy-900: #2B2E2C;
+  --navy-800: #3A3E3B;
+  --navy-700: #4A4F4C;
+  --gold-500: #C9B79C;
+  --gold-300: #D6C7B3;
+  --gold-ink: #7D938A;
+  --ivory-50: #F5F4F0;
+  --white: #FFFFFF;
+  --muted-500: #68706C;
+  --muted-600: #5C6560;
+  --on-dark-muted: #A3ABA7;
+  
+  --color-bg: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-ink: var(--text-primary);
+  --color-ink-soft: #3A3E3B;
+  --color-text-muted: var(--text-muted);
+  --color-line: var(--border-subtle);
+  --color-line-gold: rgba(201, 183, 156, 0.6);
+  --color-accent: var(--accent-sand);
+}
+
+/* Fix Hero Overlay for Sage Theme (Charcoal instead of Navy) */
+.theme-sage .hero__overlay {
+  background-image:
+    linear-gradient(to right, rgba(43, 46, 44, 0.95) 0%, rgba(43, 46, 44, 0.75) 45%, rgba(43, 46, 44, 0.20) 100%),
+    linear-gradient(to bottom, rgba(43, 46, 44, 0.60) 0%, rgba(43, 46, 44, 0.00) 30%, rgba(43, 46, 44, 0.85) 100%) !important;
+}
+
+.theme-sage .site-header {
+  background-color: rgba(43, 46, 44, 0.85) !important;
 }
