@@ -19,6 +19,13 @@
   <script src="js/animations.js" defer></script>
 </head>
 <body>
+  <!-- Floating Theme Switcher -->
+<button id="theme-shuffler" class="theme-shuffler" aria-label="Change Theme">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.85 1.03 6.53 2.72L21 8" />
+    <path d="M21 3v5h-5" />
+  </svg>
+</button>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <!-- HEADER (Same as index.html but with updated links) -->
@@ -131,36 +138,37 @@
     </section>
 
     <!-- FACTS & FIGURES (Placeholders) -->
-    <section class="section">
-      <div class="container">
-        <div class="section__head section__head--center reveal">
-          <p class="section__eyebrow">Quick Facts</p>
-          <h2 class="section__title">Wembley Academy at a glance</h2>
-        </div>
-        <div class="grid grid--auto" style="text-align: center;">
-     <!-- About page image section -->
-<div class="about__media reveal">
-  <img src="assets/Ab.jpg" alt="Wembley Academy Campus" style="border-radius: var(--radius-lg); width: 100%; height: auto; object-fit: cover;" />
-</div>
-
-<!-- Quick facts section -->
-<p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-ink); font-weight: 700; line-height: 1;">2015</p>
-            <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; margin-top: 0.5rem;">Established</p>
-          </div>
-          <div class="reveal" data-delay="1">
-            <p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-ink); font-weight: 700; line-height: 1;">{{NUMBER_OF_STUDENTS}}</p>
-            <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; margin-top: 0.5rem;">Students</p>
-          </div>
-          <div class="reveal" data-delay="2">
-            <p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-ink); font-weight: 700; line-height: 1;">{{NUMBER_OF_TEACHERS}}</p>
-            <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; margin-top: 0.5rem;">Educators</p>
-          </div>
-        </div>
-        <p class="section__note text-center" style="margin-inline: auto; text-align: center; border: 0; padding: 0;">
-          * Figures shown above are placeholders and will be updated by the school administration.
-        </p>
+  <!-- FACTS & FIGURES (Fixed Glass Look) -->
+<section class="section" style="background-image: linear-gradient(rgba(11, 20, 40, 0.85), rgba(11, 20, 40, 0.95)), url('assets/wa.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+  <div class="container">
+    <div class="section__head section__head--center reveal">
+      <p class="section__eyebrow" style="color: var(--gold-300);">Quick Facts</p>
+      <h2 class="section__title" style="color: var(--white);">Wembley Academy at a glance</h2>
+    </div>
+    
+    <div class="grid grid--auto" style="text-align: center; gap: var(--space-6);">
+      
+      <div class="card reveal" style="background: rgba(255, 255, 255, 0.1) !important; border-color: rgba(255,255,255,0.2);">
+        <p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-300); font-weight: 700; line-height: 1; margin-bottom: var(--space-2);">2015</p>
+        <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--white);">Established</p>
       </div>
-    </section>
+      
+      <div class="card reveal" data-delay="1" style="background: rgba(255, 255, 255, 0.1) !important; border-color: rgba(255,255,255,0.2);">
+        <p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-300); font-weight: 700; line-height: 1; margin-bottom: var(--space-2);">2400+</p>
+        <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--white);">Students</p>
+      </div>
+      
+      <div class="card reveal" data-delay="2" style="background: rgba(255, 255, 255, 0.1) !important; border-color: rgba(255,255,255,0.2);">
+        <p style="font-family: var(--font-heading); font-size: var(--fs-4xl); color: var(--gold-300); font-weight: 700; line-height: 1; margin-bottom: var(--space-2);">50+</p>
+        <p style="font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; color: var(--white);">Educators</p>
+      </div>
+      
+    </div>
+    <p class="section__note text-center reveal" style="margin-inline: auto; text-align: center; border: 0; padding: 0; margin-top: var(--space-6); color: rgba(255,255,255,0.6);">
+      * Figures shown above are placeholders and will be updated by the school administration.
+    </p>
+  </div>
+</section>
 
   </main>
 
@@ -202,9 +210,11 @@
       <div class="footer__col">
         <h2 class="footer__heading">Contact</h2>
         <address class="footer__contact">
-          <p>Wembley Academy<br><span class="token">{{SCHOOL_ADDRESS_LINE_1}}</span><br>Khatauli, Uttar Pradesh, India</p>
-          <p>Phone: <span class="token">{{SCHOOL_PHONE}}</span></p>
-          <p>Email: <span class="token">{{SCHOOL_EMAIL}}</span></p>
+          <p>Wembley Academy<br><span class="token">Wembley Academy, NH-58,
+Khatauli, Muzaffarnagar,
+Uttar Pradesh, India</span><br>Khatauli, Uttar Pradesh, India</p>
+          <p>Phone: <span class="token">+91 9634030072</span></p>
+          <p>Email: <span class="token">riturajahlawat@gmail.com</span></p>
         </address>
       </div>
     </div>
