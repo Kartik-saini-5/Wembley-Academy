@@ -15,7 +15,33 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <header class="site-header" id="site-header"><!-- Same Header --></header>
+  <!-- Floating Theme Switcher -->
+   <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+        <img src="assets/logo.jpg" alt="Wembley Academy Logo" style="height: 44px; width: auto; object-fit: contain; border-radius: 4px;" />
+        <span class="brand__text">
+          <span class="brand__name">Wembley Academy</span>
+          <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="academics.html">Academics</a></li>
+          <li><a class="nav__link" href="facilities.html">Facilities</a></li>
+          <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
+          <li><a class="nav__link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="admissions.html">Admission Enquiry</a>
+      </nav>
+    </div>
+  </header>
   
   <main id="main">
     <section class="page-hero">
@@ -34,15 +60,17 @@
               <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Address</strong>
               Wembley Academy<br>
               Khatauli, Uttar Pradesh, India<br>
-              <span class="token">{{SCHOOL_ADDRESS_DETAIL}}</span>
+              <span class="token">Wembley Academy, NH-58,
+Khatauli, Muzaffarnagar,
+Uttar Pradesh, India</span>
             </p>
             <p style="margin-bottom: 1.5rem;">
               <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Phone</strong>
-              <span class="token">{{SCHOOL_PHONE}}</span>
+              <span class="token">+91 9634030072</span>
             </p>
             <p>
               <strong style="display: block; color: var(--gold-ink); font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.1em;">Email</strong>
-              <span class="token">{{SCHOOL_EMAIL}}</span>
+              <span class="token">WembleyAcademy@gmail.com</span>
             </p>
           </div>
         </div>
@@ -54,8 +82,54 @@
         </div>
       </div>
     </section>
-  </main>
-  
-  <footer class="site-footer"><!-- Same Footer --></footer>
+  </main>  <footer class="site-footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+          <span class="brand__mark" aria-hidden="true">WA</span>
+          <span class="brand__text">
+            <span class="brand__name">Wembley Academy</span>
+            <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+          </span>
+        </a>
+        <p class="footer__blurb">A Nursery to Class VIII school in Khatauli, Uttar Pradesh.</p>
+        <ul class="social" aria-label="Wembley Academy on social media">
+          <li><a class="social__link" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V10H7v3h2v7h3v-7h3l1-3h-4V7.5A.5.5 0 0 1 12.5 7H15V4z"/></svg></a></li>
+          <li><a class="social__link" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+      <nav class="footer__col">
+        <h2 class="footer__heading">Explore</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col">
+        <h2 class="footer__heading">School</h2>
+        <ul class="footer__list">
+          <li><a href="campus-life.html">Campus Life</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__heading">Contact</h2>
+        <address class="footer__contact">
+          <p>Wembley Academy<br><span class="token">Wembley Academy, NH-58,
+Khatauli, Muzaffarnagar,
+Uttar Pradesh, India</span><br>Khatauli, Uttar Pradesh, India</p>
+          <p>Phone: <span class="token">+91 9634030072</span></p>
+          <p>Email: <span class="token">riturajahlawat@gmail.com</span></p>
+        </address>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="copyright-year">2026</span> Wembley Academy. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
