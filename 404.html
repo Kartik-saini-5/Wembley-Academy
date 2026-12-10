@@ -18,6 +18,8 @@
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <!-- Floating Theme Switcher -->
+
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header" data-header>
@@ -118,15 +120,53 @@
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
-        <p>&copy; <span data-year>2025</span> Wembley Academy. All rights reserved.</p>
-        <ul class="footer-bottom-links">
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="admissions.html">Admissions</a></li>
+   <footer class="site-footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+          <span class="brand__mark" aria-hidden="true">WA</span>
+          <span class="brand__text">
+            <span class="brand__name">Wembley Academy</span>
+            <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+          </span>
+        </a>
+        <p class="footer__blurb">A Nursery to Class VIII school in Khatauli, Uttar Pradesh.</p>
+        <ul class="social" aria-label="Wembley Academy on social media">
+          <li><a class="social__link" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V10H7v3h2v7h3v-7h3l1-3h-4V7.5A.5.5 0 0 1 12.5 7H15V4z"/></svg></a></li>
+          <li><a class="social__link" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a></li>
         </ul>
       </div>
+      <nav class="footer__col">
+        <h2 class="footer__heading">Explore</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col">
+        <h2 class="footer__heading">School</h2>
+        <ul class="footer__list">
+          <li><a href="campus-life.html">Campus Life</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__heading">Contact</h2>
+        <address class="footer__contact">
+          <p>Wembley Academy<br><span class="token">Wembley Academy, NH-58,
+Khatauli, Muzaffarnagar,
+Uttar Pradesh, India</span><br>Khatauli, Uttar Pradesh, India</p>
+          <p>Phone: <span class="token">+91 9634030072</span></p>
+          <p>Email: <span class="token">riturajahlawat@gmail.com</span></p>
+        </address>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="copyright-year">2026</span> Wembley Academy. All rights reserved.</p>
     </div>
   </footer>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
