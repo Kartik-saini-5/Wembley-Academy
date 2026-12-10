@@ -1,97 +1,71 @@
-/* ==========================================================================
-   WEMBLEY ACADEMY — ADMISSION FORM WITH OTP SIMULATION
-   ========================================================================== */
-
 (function() {
   'use strict';
   
-  var form = document.getElementById('admission-form');
-  if (!form) return;
+  var admissionForm = document.getElementById('admissionForm');
+  if (!admissionForm) return;
   
-  var status = form.querySelector('[data-form-status]');
-  var submitBtn = form.querySelector('[type="submit"]');
-  var submitting = false;
+  var submitBtn = document.getElementById('submitBtn');
+  var otpSection = document.getElementById('otpSection');
+  var sendOtpBtn = document.getElementById('sendOtpBtn');
+  var verifyOtpBtn = document.getElementById('verifyOtpBtn');
+  var phoneInput = document.getElementById('phone');
+  var otpInput = document.getElementById('otpCode');
+  var messageBox = document.getElementById('formMessage');
   
-  // OTP Elements
-  var mobileInput = document.getElementById('mobile');
-  var btnSendOtp = document.getElementById('btn-send-otp');
-  var otpWrapper = document.getElementById('otp-wrapper');
-  var otpInput = document.getElementById('otp');
-  var otpError = document.getElementById('otp-error');
-  var otpHint = document.getElementById('otp-hint');
+  var isOtpVerified = false;
   
-  var isMobileVerified = false;
-  var generatedOtp = null;
+  function showMessage(msg, type) {
+    messageBox.textContent = msg;
+    messageBox.style.display = 'block';
+    messageBox.style.color = type === 'error' ? '#D9534F' : '#107C41';
+    messageBox.style.background = type === 'error' ? '#FFF0F0' : '#F0FFF4';
+  }
   
-  // --- 1. OTP SIMULATION LOGIC ---
-  btnSendOtp.addEventListener('click', function() {
-    var mobile = mobileInput.value.trim();
-    
-    if (mobile.length !== 10 || isNaN(mobile)) {
-      alert("Please enter a valid 10-digit mobile number first.");
+  // SEND OTP CLICK
+  sendOtpBtn.addEventListener('click', function() {
+    var phone = phoneInput.value.trim();
+    if (phone.length !== 10) {
+      showMessage('Please enter a 10-digit mobile number first.', 'error');
       return;
     }
     
-    // Generate random 4-digit OTP
-    generatedOtp = Math.floor(1000 + Math.random() * 9000).toString();
+    showMessage('Demo OTP sent! Enter 123456 below.', 'success');
     
-    // Simulate SMS sent
-    btnSendOtp.textContent = 'Sending...';
-    btnSendOtp.disabled = true;
-    
-    setTimeout(function() {
-      btnSendOtp.textContent = 'OTP Sent';
-      btnSendOtp.style.backgroundColor = '#2E7D5B';
-      btnSendOtp.style.color = 'white';
+    // MAGIC LINE: Displays the OTP box
+    otpSection.style.display = 'block';
+  });
+  
+  // VERIFY OTP CLICK
+  verifyOtpBtn.addEventListener('click', function() {
+    var otp = otpInput.value.trim();
+    if (otp === '123456') {
+      showMessage('Mobile number verified successfully! You can submit now.', 'success');
+      isOtpVerified = true;
       
-      otpWrapper.style.display = 'flex';
-      otpHint.textContent = "Demo OTP: " + generatedOtp; // In real life, this goes via SMS
-      otpHint.hidden = false;
-      otpInput.focus();
-    }, 800);
-  });
-  
-  otpInput.addEventListener('input', function() {
-    if (this.value === generatedOtp) {
-      isMobileVerified = true;
-      otpError.hidden = true;
-      this.style.borderColor = '#2E7D5B';
-      otpHint.textContent = "Mobile verified successfully!";
-      otpHint.style.color = "#2E7D5B";
-      btnSendOtp.textContent = "Verified ✓";
-      btnSendOtp.style.backgroundColor = "#2E7D5B";
+      // Hide OTP box and enable submit button
+      otpSection.style.display = 'none';
+      phoneInput.readOnly = true;
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '1';
+      submitBtn.style.cursor = 'pointer';
     } else {
-      isMobileVerified = false;
-      this.style.borderColor = '';
+      showMessage('Invalid OTP. Please enter 123456.', 'error');
     }
   });
   
-  // --- 2. FORM SUBMISSION OVERRIDE ---
-  form.addEventListener('submit', function(event) {
-    if (!isMobileVerified) {
-      event.preventDefault();
-      otpError.textContent = 'Please verify your mobile number using OTP.';
-      otpError.hidden = false;
+  // SUBMIT FORM
+  admissionForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    if (!isOtpVerified) {
+      showMessage('Please verify your mobile number first.', 'error');
       return;
     }
-    
-    if (submitting) {
-      event.preventDefault();
-      return;
-    }
-    
-    submitting = true;
-    if (submitBtn) {
-      submitBtn.disabled = true;
-      submitBtn.classList.add('is-loading');
-    }
-    if (status) {
-      status.className = 'form-status form-status--info';
-      status.textContent = 'Sending your enquiry… please wait.';
-      status.removeAttribute('hidden');
-    }
+    submitBtn.textContent = 'Submitting...';
+    setTimeout(function() {
+      showMessage('Admission Form Submitted Successfully! (Demo)', 'success');
+      admissionForm.reset();
+      submitBtn.textContent = 'Submitted';
+    }, 1000);
   });
   
-  // (Baaki ka purana validation code yahan aayega - previous phase se)
-  // ... [Standard Validation Code] ...
 })();
