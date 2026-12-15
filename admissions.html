@@ -31,10 +31,173 @@
         <ul class="nav__list">
           <li><a class="nav__link" href="index.html">Home</a></li>
           <li><a class="nav__link" href="about.html">About</a></li>
+<li class="nav__item--dropdown"><div class="nav__dropdown-head"><a class="nav__link" href="academics.html">Academics</a><button type="button" class="nav__dropdown-toggle" aria-expanded="false" aria-label="Toggle Academics"><span class="nav__caret">&#9662;</span></button></div><ul class="nav__submenu"><li><a class="nav__sublink" href="academics.html">Academic Program</a></li><li><a class="nav__sublink" href="fee-structure.html">Fee Structure</a></li></ul></li>
+          <li><a class="nav__link" href="facilities.html">Facilities</a></li>
+          <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
+          <li><a class="nav__link is-active<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Achievements — Wembley Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Floating Theme Switcher -->
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+        <img src="assets/logo.jpg" alt="Wembley Academy Logo" style="height: 44px; width: auto; object-fit: contain; border-radius: 4px;" />
+        <span class="brand__text">
+          <span class="brand__name">Wembley Academy</span>
+          <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
           <li><a class="nav__link" href="academics.html">Academics</a></li>
           <li><a class="nav__link" href="facilities.html">Facilities</a></li>
           <li><a class="nav__link" href="campus-life.html">Campus Life</a></li>
-          <li><a class="nav__link is-active" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="admissions.html">Admissions</a></li>
+          <li><a class="nav__link" href="contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="admissions.html">Admission Enquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="page-hero__breadcrumb">Home <span>/</span> Achievements</p>
+        <h1 class="page-hero__title">Our Achievements</h1>
+        <p class="page-hero__lede">Celebrating the hard work and success of our students and faculty.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="section__eyebrow">Hall of Fame</p>
+          <h2 class="section__title">Academic Excellence</h2>
+          <p class="section__lede">Records of our students' outstanding performances in various fields.</p>
+        </div>
+
+        <div class="grid grid--auto">
+          
+          <article class="card reveal" style="text-align: center;">
+            <span class="card__icon" style="margin-inline: auto;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 15l-2 5-3-2-3 2V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16l-3-2-3 2-2-5z"/></svg>
+            </span>
+            <h3 class="card__title">Board Exam Toppers</h3>
+            <p class="card__text">Our students consistently achieve high scores in Class XII and other assessments.</p>
+            <p class="card__meta"><span class="token">{{TOPPER_DETAILS}}</span></p>
+          </article>
+
+          <article class="card reveal" data-delay="1" style="text-align: center;">
+            <span class="card__icon" style="margin-inline: auto;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+            </span>
+            <h3 class="card__title">Sports Champions</h3>
+            <p class="card__text">Winners of inter-school tournaments in cricket, athletics, and indoor games.</p>
+            <p class="card__meta"><span class="token">{{SPORTS_DETAILS}}</span></p>
+          </article>
+
+          <article class="card reveal" data-delay="2" style="text-align: center;">
+            <span class="card__icon" style="margin-inline: auto;" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5.6c0 4.2-2.9 7.5-7 9.4-4.1-1.9-7-5.2-7-9.4V6l7-3z"/></svg>
+            </span>
+            <h3 class="card__title">Cultural &amp; Arts</h3>
+            <p class="card__text">Recognition in debates, art competitions, and cultural festivals across the region.</p>
+            <p class="card__meta"><span class="token">{{CULTURAL_DETAILS}}</span></p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section--tight">
+      <div class="container cta__inner">
+        <div>
+          <h2 class="cta__title">Join a community of achievers</h2>
+          <p class="cta__text">Give your child the foundation they need to succeed.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--primary btn--lg" href="admissions.html">Apply for Admission</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Wembley Academy — Home">
+          <span class="brand__mark" aria-hidden="true">WA</span>
+          <span class="brand__text">
+            <span class="brand__name">Wembley Academy</span>
+            <span class="brand__tag">Khatauli, Uttar Pradesh</span>
+          </span>
+        </a>
+        <p class="footer__blurb">A Nursery to Class VIII school in Khatauli, Uttar Pradesh.</p>
+        <ul class="social" aria-label="Wembley Academy on social media">
+          <li><a class="social__link" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 4h-2.5A3.5 3.5 0 0 0 9 7.5V10H7v3h2v7h3v-7h3l1-3h-4V7.5A.5.5 0 0 1 12.5 7H15V4z"/></svg></a></li>
+          <li><a class="social__link" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a></li>
+        </ul>
+      </div>
+      <nav class="footer__col">
+        <h2 class="footer__heading">Explore</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+<li class="nav__item--dropdown"><div class="nav__dropdown-head"><a class="nav__link" href="academics.html">Academics</a><button type="button" class="nav__dropdown-toggle" aria-expanded="false" aria-label="Toggle Academics"><span class="nav__caret">&#9662;</span></button></div><ul class="nav__submenu"><li><a class="nav__sublink" href="academics.html">Academic Program</a></li><li><a class="nav__sublink" href="fee-structure.html">Fee Structure</a></li></ul></li>
+          <li><a href="facilities.html">Facilities</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col">
+        <h2 class="footer__heading">School</h2>
+        <ul class="footer__list">
+          <li><a href="campus-life.html">Campus Life</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__heading">Contact</h2>
+        <address class="footer__contact">
+          <p>Wembley Academy<br><span class="token">Wembley Academy, NH-58,
+Khatauli, Muzaffarnagar,
+Uttar Pradesh, India</span><br>Khatauli, Uttar Pradesh, India</p>
+          <p>Phone: <span class="token">+91 9634030072</span></p>
+          <p>Email: <span class="token">riturajahlawat@gmail.com</span></p>
+        </address>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="copyright-year">2026</span> Wembley Academy. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>href="admissions.html">Admissions</a></li>
           <li><a class="nav__link" href="contact.html">Contact</a></li>
         </ul>
       </nav>
