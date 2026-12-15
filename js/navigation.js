@@ -140,4 +140,28 @@
   
   /* ---- Initial state ---- */
   updateHeaderState();
+  /* ---- Academics Dropdown Toggle ---- */
+var dropdownItems = document.querySelectorAll('.nav__item--dropdown');
+
+dropdownItems.forEach(function(item) {
+  var toggleBtn = item.querySelector('.nav__dropdown-toggle');
+  if (!toggleBtn) return;
+  
+  toggleBtn.addEventListener('click', function(event) {
+    event.stopPropagation();
+    var isOpen = item.classList.toggle('is-open');
+    toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+});
+
+// Bahar click karne par desktop dropdown band ho jaye
+document.addEventListener('click', function(event) {
+  dropdownItems.forEach(function(item) {
+    if (!item.contains(event.target)) {
+      item.classList.remove('is-open');
+      var btn = item.querySelector('.nav__dropdown-toggle');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
 })();
