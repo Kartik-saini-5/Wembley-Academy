@@ -1474,3 +1474,414 @@ form.reveal {
   width: 24px;
   height: 24px;
 }
+/* ==========================================================================
+   CLEAN FIX — NAV DROPDOWN & ACADEMICS SWITCHER
+   ========================================================================== */
+
+/* Dropdown container */
+.nav__item--dropdown {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav__dropdown-head {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.nav__dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+}
+
+.nav__caret {
+  font-size: 0.7rem;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.nav__item--dropdown.is-open .nav__caret {
+  transform: rotate(180deg);
+}
+
+.nav__submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mobile: accordion style inside slide-in menu */
+@media (max-width: 1023px) {
+  .nav__item--dropdown {
+    display: block !important;
+    width: 100%;
+  }
+  
+  .nav__dropdown-head {
+    justify-content: space-between;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  
+  .nav__dropdown-head .nav__link {
+    border-bottom: 0 !important;
+    flex: 1;
+  }
+  
+  .nav__submenu {
+    display: none;
+    padding: 6px 0 10px 14px;
+    border-left: 2px solid var(--gold-500);
+    margin: 6px 0 8px 0;
+    background: transparent;
+  }
+  
+  .nav__item--dropdown.is-open .nav__submenu {
+    display: block;
+  }
+  
+  .nav__sublink {
+    display: block;
+    padding: 10px 0;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+  }
+  
+  .nav__sublink:hover {
+    color: var(--gold-300);
+  }
+}
+
+/* Desktop: floating glass dropdown */
+@media (min-width: 1024px) {
+  .nav__submenu {
+    position: absolute !important;
+    top: calc(100% + 10px) !important;
+    left: 0 !important;
+    min-width: 210px;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    background: rgba(11, 20, 40, 0.97) !important;
+    border: 1px solid rgba(226, 204, 160, 0.28) !important;
+    border-radius: var(--radius-md) !important;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateY(6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    z-index: 300 !important;
+  }
+  
+  .nav__item--dropdown:hover .nav__submenu,
+  .nav__item--dropdown.is-open .nav__submenu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+  }
+  
+  .nav__sublink {
+    display: block !important;
+    padding: 10px 18px !important;
+    font-size: var(--fs-sm) !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+    border: 0 !important;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  
+  .nav__sublink:hover {
+    background: rgba(200, 169, 107, 0.16) !important;
+    color: var(--gold-300) !important;
+  }
+}
+
+/* Premium 2-option pill switcher (Academic Program / Fee Structure) */
+.academics-tabs {
+  display: inline-flex;
+  padding: 5px;
+  gap: 4px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(11, 20, 40, 0.12);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-8);
+}
+
+.academics-tab {
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  text-decoration: none;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.academics-tab:hover {
+  color: var(--gold-ink);
+}
+
+.academics-tab.is-active {
+  background: var(--navy-900);
+  color: var(--gold-300);
+  box-shadow: 0 4px 12px rgba(11, 20, 40, 0.25);
+}
+/* ==========================================================================
+   PREMIUM LUXURY FEE STRUCTURE UI
+   ========================================================================== */
+
+/* Session Banner */
+.fee-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.5rem;
+  margin-bottom: 2.5rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(11, 20, 40, 0.96), rgba(23, 37, 65, 0.92));
+  border: 1px solid rgba(200, 169, 107, 0.45);
+  box-shadow: 0 12px 32px rgba(11, 20, 40, 0.18);
+  color: #fff;
+}
+
+.fee-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.fee-banner__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold-300);
+  box-shadow: 0 0 12px var(--gold-500);
+  flex: none;
+}
+
+.fee-banner__label {
+  font-size: var(--fs-2xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  font-weight: 600;
+}
+
+.fee-banner__title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.fee-banner__tag {
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background: rgba(200, 169, 107, 0.16);
+  border: 1px solid rgba(200, 169, 107, 0.45);
+  color: var(--gold-300);
+}
+
+/* Grid of Premium Class Cards */
+.fee-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .fee-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Individual Luxury Class Card */
+.fee-card {
+  position: relative;
+  overflow: hidden;
+  padding: 1.5rem 1.6rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(247, 245, 239, 0.82) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(200, 169, 107, 0.35);
+  box-shadow:
+    0 8px 28px rgba(11, 20, 40, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 0.61, 0.36, 1),
+    box-shadow 0.4s cubic-bezier(0.22, 0.61, 0.36, 1),
+    border-color 0.4s ease;
+}
+
+/* Top Gold Shimmer Line */
+.fee-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold-500), var(--gold-300), transparent);
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+/* Corner Soft Gold Aura */
+.fee-card::after {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 169, 107, 0.22), transparent 70%);
+  pointer-events: none;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Hover Effect */
+.fee-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(200, 169, 107, 0.85);
+  box-shadow:
+    0 22px 44px rgba(11, 20, 40, 0.12),
+    0 0 24px rgba(200, 169, 107, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.fee-card:hover::after {
+  transform: scale(1.35);
+  opacity: 1;
+}
+
+/* Card Header */
+.fee-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(200, 169, 107, 0.28);
+}
+
+.fee-card__class {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fee-card__num {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #172541, #0B1428);
+  color: var(--gold-300);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  border: 1px solid rgba(200, 169, 107, 0.5);
+  box-shadow: 0 4px 12px rgba(11, 20, 40, 0.2);
+  flex: none;
+}
+
+.fee-card__name {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  line-height: 1.2;
+}
+
+.fee-card__badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background: rgba(200, 169, 107, 0.16);
+  color: var(--gold-ink);
+  border: 1px solid rgba(200, 169, 107, 0.4);
+  white-space: nowrap;
+}
+
+/* Fee Detail Rows inside Card */
+.fee-card__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fee-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 20, 40, 0.03);
+  border: 1px solid rgba(11, 20, 40, 0.05);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.fee-card:hover .fee-card__row {
+  background: rgba(200, 169, 107, 0.08);
+  border-color: rgba(200, 169, 107, 0.25);
+}
+
+.fee-card__label {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.fee-card__value {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--navy-900);
+  text-align: right;
+}
+
+.fee-card__value--pending {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  background: rgba(200, 169, 107, 0.14);
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-pill);
+  border: 1px dashed rgba(200, 169, 107, 0.6);
+}
